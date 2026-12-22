@@ -1,0 +1,3 @@
+[submodule "dragology"]
+	path = dragology
+	url = https://github.com/declarative-dragging/dragology.git
